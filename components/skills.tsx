@@ -53,18 +53,13 @@ const { ref} = useSectionInView('Skills');
                                     {group.title}
                                 </h3>
                                 <ul className="flex flex-wrap gap-2 text-sm text-[color:var(--muted)]">
-                                    {group.items.map((skill, index) => (
-                                        <motion.li
+                                    {group.items.map((skill) => (
+                                        <li
                                             key={skill}
                                             className="chip-pill px-3 py-2"
-                                            variants={fadeInAnimationsVariants}
-                                            initial="initial"
-                                            whileInView="animate"
-                                            viewport={{ once: true }}
-                                            custom={index}
                                         >
                                             {skill}
-                                        </motion.li>
+                                        </li>
                                     ))}
                                 </ul>
                             </motion.article>

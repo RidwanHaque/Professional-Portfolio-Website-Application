@@ -5,6 +5,7 @@ import Footer from "@/components/footer";
 import ThemeSwitch from "@/components/theme-switch";
 import ThemeContextProvider from "@/context/theme-context";
 import { Toaster } from "react-hot-toast";
+import ParticlesBackground from "@/components/particles-background";
 
 // Using system fonts to avoid remote Google Fonts fetch during build
 
@@ -21,6 +22,8 @@ export default function RootLayout({
   return (
     <html lang="en" className="!scroll-smooth">
       <body className={`app-shell text-[color:var(--text)] relative pt-28 sm:pt-36`}>
+
+        <ParticlesBackground />
 
         <ThemeContextProvider>
           <ActiveSectionContextProvider>

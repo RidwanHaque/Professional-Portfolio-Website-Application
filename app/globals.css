@@ -91,9 +91,13 @@ body.app-shell {
 }
 
 /* Keep content stacking context, but exclude the header so the nav can float above everything */
-body.app-shell > *:not(header):not(.theme-toggle) {
+body.app-shell > *:not(header):not(.theme-toggle):not(.particles-bg) {
   position: relative;
   z-index: 1;
+}
+
+.particles-bg canvas {
+  display: block;
 }
 
 .font-display {
