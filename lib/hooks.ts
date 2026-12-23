@@ -1,32 +1,13 @@
 //creating custom hook
 import { useInView } from 'react-intersection-observer';
-import { useEffect } from 'react';
-import { useActiveSectionContext } from '@/context/active-section-context';
 import type { SectionName } from '@/lib/types';
 
-// type useSectionInViewProps = {
-//     sectionName: SectionName;
-// };
+// Keeps the old threshold argument so section components do not change.
+// The active nav section is now set by scroll position in the context provider.
+export function useSectionInView(_sectionName: SectionName, threshold = 0.2) {
+  const { ref } = useInView({ threshold });
 
-
-export function useSectionInView(sectionName: SectionName, threshold = 0.2) {
-  const { ref , inView } = useInView({
-    threshold,
-    //triggerOnce: true, // Only trigger once when it comes into view
-  });
-  const {setActiveSection, timeOfLastClick} = useActiveSectionContext();
-  
-
-  useEffect(() => {
-  if (inView && Date.now() - timeOfLastClick > 1000) {
-    setActiveSection(sectionName);
-  }
-}, [inView, setActiveSection, timeOfLastClick, sectionName]);
-
-return {
+  return {
     ref,
-}
-
-
-
+  };
 }
