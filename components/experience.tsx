@@ -58,6 +58,7 @@ export default function Experience() {
                 background: "transparent",
                 color: "var(--accent)",
                 border: "1px solid var(--line)",
+                boxShadow: "none",
                 fontSize: "1rem",
                 padding: shouldEnlargeLogo ? 0 : "6px",
                 borderRadius: 0,
@@ -72,6 +73,7 @@ export default function Experience() {
                 background: "var(--surface-2)",
                 color: "var(--accent)",
                 border: "1px solid var(--line)",
+                boxShadow: "none",
                 fontSize: "1.5rem",
               };
 
