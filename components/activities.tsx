@@ -22,7 +22,7 @@ export default function Activities() {
         {activitiesData.map((activity, index) => (
           <motion.article
             key={activity.title}
-            className="chip-panel rounded-2xl p-5 sm:p-6 grid gap-5 md:grid-cols-[0.6fr_1fr] items-center"
+            className="chip-panel p-5 sm:p-6 grid gap-5 md:grid-cols-[0.6fr_1fr] items-center"
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4, delay: index * 0.05 }}
@@ -33,7 +33,7 @@ export default function Activities() {
                 src={activity.imageUrl}
                 alt={activity.title}
                 sizes="(max-width: 768px) 100vw, 40vw"
-                className="w-full h-auto rounded-xl border border-[color:var(--line)] glow-ring object-cover"
+                className="w-full h-auto border border-[color:var(--line)] glow-ring object-cover"
               />
             </div>
             <div>
@@ -48,7 +48,7 @@ export default function Activities() {
               </p>
               <div className="mt-4 flex flex-wrap gap-2 text-xs">
                 {activity.tags.map((tag) => (
-                  <span key={tag} className="chip-pill rounded-full px-3 py-1">
+                  <span key={tag} className="chip-pill px-3 py-1">
                     {tag}
                   </span>
                 ))}

@@ -27,7 +27,7 @@ export default function Intro() {
     >
       <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr]">
         <motion.div
-          className="hero-card chip-panel rounded-3xl px-6 py-8 sm:px-10 sm:py-10 text-center lg:text-left"
+          className="hero-card chip-panel px-6 py-8 sm:px-10 sm:py-10 text-center lg:text-left"
           initial={{ opacity: 0, y: 80 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ type: "tween", duration: 0.5 }}
@@ -35,9 +35,6 @@ export default function Intro() {
           <p className="hero-eyebrow">Silicon systems + embedded intelligence</p>
           <motion.h1
             className="hero-title font-display mt-4 text-2xl sm:text-3xl lg:text-4xl leading-tight font-bold"
-            style={{
-              textShadow: "0 0 30px rgba(139, 92, 246, 0.4), 0 0 60px rgba(236, 72, 153, 0.2)"
-            }}
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ type: "tween", duration: 0.6, delay: 0.1 }}
@@ -49,6 +46,10 @@ export default function Intro() {
             minor at Georgia Tech, building systems at the intersection of chip
             design, embedded hardware, and real-world impact.
           </p>
+          <p className="mt-3 text-base sm:text-lg text-[color:var(--muted)]">
+            Looking for full-time roles in technology that improves lives and
+            expands the frontier of human capability.
+          </p>
 
           <div className="mt-6 flex flex-wrap justify-center lg:justify-start gap-2 text-xs sm:text-sm">
             {[
@@ -56,7 +57,7 @@ export default function Intro() {
               "Semiconductors & computer chips",
               "Aerospace & space exploration",
             ].map((label) => (
-              <span key={label} className="chip-pill rounded-full px-3 py-1">
+              <span key={label} className="chip-pill px-3 py-1">
                 {label}
               </span>
             ))}
@@ -70,7 +71,7 @@ export default function Intro() {
           >
             <a
               href="#contact"
-              className="group btn-primary px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-110 hover:scale-110 active:scale-105 transition"
+              className="group btn-primary px-7 py-3 flex items-center gap-2 outline-none focus:scale-110 hover:scale-110 active:scale-105 transition"
               onClick={() =>{
                 setActiveSection("Contact");
                 setTimeOfLastClick(Date.now());
@@ -81,7 +82,7 @@ export default function Intro() {
             </a>
 
             <a
-              className="group btn-secondary px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-110 hover:scale-110 active:scale-105 transition cursor-pointer"
+              className="group btn-secondary px-7 py-3 flex items-center gap-2 outline-none focus:scale-110 hover:scale-110 active:scale-105 transition cursor-pointer"
               href="/RidwanHaque_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
@@ -91,7 +92,7 @@ export default function Intro() {
             </a>
 
             <a
-              className="icon-btn p-4 flex items-center gap-2 rounded-full focus:scale-[1.15] hover:scale-[1.15] active:scale-105 transition cursor-pointer"
+              className="icon-btn flex h-12 w-12 items-center justify-center text-xl focus:scale-[1.15] hover:scale-[1.15] active:scale-105 transition cursor-pointer"
               href="https://www.linkedin.com/in/ridwanhaque0942/"
               target="_blank"
             >
@@ -99,7 +100,7 @@ export default function Intro() {
             </a>
 
             <a
-              className="icon-btn p-4 flex items-center gap-2 text-[1.35rem] rounded-full focus:scale-[1.15] hover:scale-[1.15] active:scale-105 transition cursor-pointer"
+              className="icon-btn flex h-12 w-12 items-center justify-center text-xl focus:scale-[1.15] hover:scale-[1.15] active:scale-105 transition cursor-pointer"
               href="https://github.com/ridwanhaque"
               target="_blank"
             >
@@ -114,11 +115,7 @@ export default function Intro() {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ type: "tween", duration: 0.6, delay: 0.15 }}
         >
-          <div className="hero-orbit hero-orbit--outer"></div>
-          <div className="hero-orbit hero-orbit--inner"></div>
-          <div className="hero-chip hero-chip--a"></div>
-          <div className="hero-chip hero-chip--b"></div>
-          <div className="relative z-10 rounded-[2.5rem] border border-[color:var(--line)] bg-[color:var(--surface)] p-4 glow-ring">
+          <div className="relative z-10 border border-[color:var(--line)] bg-[color:var(--surface)] p-4">
             <Image
               src="/newmephoto.png"
               alt="Ridwan Portrait"
@@ -131,15 +128,6 @@ export default function Intro() {
           </div>
         </motion.div>
       </div>
-
-      <motion.p
-        className="mt-10 text-center text-sm text-[color:var(--muted)]"
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ type: "tween", duration: 0.5, delay: 0.35 }}
-      >
-        Looking for full-time roles in technology that improves lives and expands the frontier of human capability.
-      </motion.p>
 
       <motion.div
         className="mt-12 flex justify-center"

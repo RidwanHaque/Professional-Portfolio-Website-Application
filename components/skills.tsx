@@ -42,7 +42,7 @@ const { ref} = useSectionInView('Skills');
                         {skillGroups.map((group, groupIndex) => (
                             <motion.article
                                 key={group.title}
-                                className="chip-panel rounded-2xl p-5 text-left"
+                                className="chip-panel p-5 text-left"
                                 variants={fadeInAnimationsVariants}
                                 initial="initial"
                                 whileInView="animate"
@@ -56,7 +56,7 @@ const { ref} = useSectionInView('Skills');
                                     {group.items.map((skill, index) => (
                                         <motion.li
                                             key={skill}
-                                            className="chip-pill rounded-xl px-3 py-2"
+                                            className="chip-pill px-3 py-2"
                                             variants={fadeInAnimationsVariants}
                                             initial="initial"
                                             whileInView="animate"

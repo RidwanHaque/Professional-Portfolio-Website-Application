@@ -32,7 +32,7 @@ export default function Experience() {
           ].some((keyword) => companyName.includes(keyword));
           const logoSize = shouldEnlargeLogo ? 58 : 42;
           const iconElement = hasLogo ? (
-            <div className="flex h-full w-full items-center justify-center overflow-hidden rounded-[8px]">
+            <div className="flex h-full w-full items-center justify-center overflow-hidden">
               <Image
                 src={item.logo as string}
                 alt={`${item.company} logo`}
@@ -58,10 +58,9 @@ export default function Experience() {
                 background: "transparent",
                 color: "var(--accent)",
                 border: "1px solid var(--line)",
-                boxShadow: "0 0 8px var(--glow)",
                 fontSize: "1rem",
                 padding: shouldEnlargeLogo ? 0 : "6px",
-                borderRadius: "8px",
+                borderRadius: 0,
                 width: shouldEnlargeLogo ? 58 : 48,
                 height: shouldEnlargeLogo ? 58 : 48,
                 display: "flex",
@@ -73,7 +72,6 @@ export default function Experience() {
                 background: "var(--surface-2)",
                 color: "var(--accent)",
                 border: "1px solid var(--line)",
-                boxShadow: "0 0 18px var(--glow)",
                 fontSize: "1.5rem",
               };
 
@@ -86,7 +84,7 @@ export default function Experience() {
                   border: "1px solid var(--line)",
                   textAlign: "left",
                   padding: "1.3rem 2rem",
-                  borderRadius: "0.75rem",
+                  borderRadius: 0,
                 }}
                 contentArrowStyle={{
                   borderRight: "0.4rem solid var(--line)",

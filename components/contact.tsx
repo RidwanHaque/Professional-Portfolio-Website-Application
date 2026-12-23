@@ -58,7 +58,7 @@ export default function Contact() {
         }}
       >
         <input
-          className="field-input h-14 px-4 rounded-lg transition-all focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)]"
+          className="field-input h-14 px-4 transition-all focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)]"
           name="senderEmail"
           type="email"
           required
@@ -66,7 +66,7 @@ export default function Contact() {
           placeholder="Your email"
         />
         <textarea
-          className="field-input h-52 my-3 rounded-lg p-4 transition-all focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)]"
+          className="field-input h-52 my-3 p-4 transition-all focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)]"
           name="message"
           placeholder="Your message"
           required

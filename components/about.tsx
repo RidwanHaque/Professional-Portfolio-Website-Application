@@ -37,7 +37,6 @@ export default function About() {
         Outside of engineering, I enjoy <span className="font-medium">hiking, traveling, trying new activities, producing digital music, and exploring 3D design workflows</span>. I value meeting new people, building meaningful connections, and forming lifelong friendships.
       </p>
 
-      <h3 className="text-xl font-semibold mb-2 font-display text-[color:var(--text)]">Career Goals</h3>
       <p className="mb-3">
         I&apos;m pursuing opportunities in <span className="font-medium">embedded systems, semiconductor manufacturing, systems engineering, aerospace, cybersecurity, and software development</span>. I&apos;m especially interested in building reliable, secure, and practical technology that connects hardware and software.
       </p>

@@ -32,13 +32,13 @@ export default function Project({
       transition={{ duration: 0.5, ease: "easeOut" }}
       className="group mb-3 sm:mb-8 last:mb-0"
     >
-      <section className="chip-panel max-w-[75rem] rounded-2xl overflow-hidden p-5 sm:p-10 grid sm:grid-cols-[minmax(0,1.35fr)_minmax(0,0.85fr)] gap-6 sm:gap-8 items-start sm:justify-between transition hover:shadow-[0_0_50px_var(--glow)]">
+      <section className="chip-panel max-w-[75rem] overflow-hidden p-5 sm:p-10 grid sm:grid-cols-[minmax(0,1.35fr)_minmax(0,0.85fr)] gap-6 sm:gap-8 items-start sm:justify-between transition">
         <div className="flex flex-col h-full">
           <h3 className="text-2xl font-semibold">{title}</h3>
           <ul className="flex flex-wrap mt-4 gap-2">
             {tags.map((tag, index) => (
               <li
-                className="tag-chip px-3 py-1 text-[0.7rem] uppercase tracking-wider rounded-full"
+                className="tag-chip px-3 py-1 text-[0.7rem] uppercase tracking-wider"
                 key={index}
               >
                 {tag}
@@ -60,7 +60,7 @@ export default function Project({
             </AnimatePresence>
             {description.length > 120 && (
               <button
-                className="ml-2 inline-flex items-center gap-1 px-3 py-1 rounded-full btn-secondary text-sm font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)]"
+                className="ml-2 inline-flex items-center gap-1 px-3 py-1 btn-secondary text-sm font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)]"
                 onClick={() => setExpanded((v) => !v)}
                 aria-expanded={expanded}
               >
@@ -85,7 +85,7 @@ export default function Project({
             src={imageUrl}
             alt="Project I worked on"
             quality={95}
-            className="w-full max-w-[28rem] rounded-xl border border-[color:var(--line)] glow-ring transition group-hover:scale-[1.03] group-hover:translate-y-2"
+            className="w-full max-w-[28rem] border border-[color:var(--line)] glow-ring transition group-hover:scale-[1.03] group-hover:translate-y-2"
           />
         </div>
       </section>
