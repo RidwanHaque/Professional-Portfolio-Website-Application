@@ -80,7 +80,7 @@ export default function Project({
             )}
           </p>
         </div>
-        <div className="hidden sm:flex justify-end items-start self-start h-full">
+        <div className="flex justify-end items-start self-start h-full">
           <Image
             src={imageUrl}
             alt="Project I worked on"
