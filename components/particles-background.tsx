@@ -8,7 +8,7 @@ declare global {
   }
 }
 
-const PURPLE = "#a855f7";
+const PURPLE = "#c084fc";
 
 export default function ParticlesBackground() {
   useEffect(() => {
@@ -21,31 +21,31 @@ export default function ParticlesBackground() {
       window.particlesJS("particles-js", {
         particles: {
           number: {
-            value: 60,
+            value: 110,
             density: { enable: true, value_area: 900 },
           },
           color: { value: PURPLE },
           shape: { type: "circle" },
           opacity: {
-            value: 0.5,
+            value: 0.85,
             random: true,
             anim: { enable: false },
           },
           size: {
-            value: 2.5,
+            value: 3.5,
             random: true,
             anim: { enable: false },
           },
           line_linked: {
             enable: true,
-            distance: 130,
+            distance: 150,
             color: PURPLE,
-            opacity: 0.25,
-            width: 1,
+            opacity: 0.55,
+            width: 1.2,
           },
           move: {
             enable: true,
-            speed: 1.2,
+            speed: 1.4,
             direction: "none",
             random: true,
             straight: false,
